@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Medilink</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow-md fixed w-full z-50 top-0">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">Medi<span class="text-sky-500">link</span></h1>
+      <nav class="space-x-6 text-gray-700 font-medium">
+        <a href="index.html" class="hover:text-blue-600">Home</a>
+        <a href="about.html" class="text-blue-600 font-semibold">About</a>
+        <a href="services.html" class="hover:text-blue-600">Services</a>
+        <a href="contact.html" class="hover:text-blue-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- About Hero -->
+  <section class="pt-32 pb-20 bg-gradient-to-r from-blue-100 to-blue-50">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center gap-10" data-aos="fade-up">
+      <div class="md:w-1/2">
+        <h2 class="text-4xl font-bold text-blue-700 mb-4">About Medilink</h2>
+        <p class="text-gray-600 leading-relaxed">
+          Medilink was founded with a mission to simplify healthcare access through technology.
+          We believe that every patient deserves a smooth, transparent, and reliable connection with their healthcare providers.
+        </p>
+        <p class="text-gray-600 mt-4 leading-relaxed">
+          Our platform bridges the gap between hospitals, patients, and doctors — enabling better care,
+          quick consultations, and a digital record system that truly empowers patients.
+        </p>
+      </div>
+      <div class="md:w-1/2" data-aos="zoom-in">
+        <img src="assets/images/team.jpg" alt="Our Team" class="rounded-xl shadow-lg w-full">
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission Section -->
+  <section class="py-20 bg-white" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold text-blue-700 mb-6">Our Mission</h2>
+      <p class="text-gray-600 max-w-3xl mx-auto">
+        To revolutionize healthcare by integrating digital solutions that make medical services more accessible, efficient, and personalized.
+      </p>
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div class="bg-blue-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+          <img src="assets/images/innovation.png" alt="Innovation" class="mx-auto w-14 mb-4">
+          <h3 class="font-semibold text-blue-600 text-lg mb-2">Innovation</h3>
+          <p class="text-gray-600">Leveraging modern tech to transform traditional healthcare experiences.</p>
+        </div>
+        <div class="bg-blue-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+          <img src="assets/images/shield.png" alt="Trust" class="mx-auto w-14 mb-4">
+          <h3 class="font-semibold text-blue-600 text-lg mb-2">Trust</h3>
+          <p class="text-gray-600">Building transparent and reliable connections between doctors and patients.</p>
+        </div>
+        <div class="bg-blue-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+          <img src="assets/images/healthcare.png" alt="Care" class="mx-auto w-14 mb-4">
+          <h3 class="font-semibold text-blue-600 text-lg mb-2">Care</h3>
+          <p class="text-gray-600">Putting patient well-being at the heart of every service we design.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Team Section -->
+  <section class="py-20 bg-blue-50" data-aos="fade-up">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold text-blue-700 mb-12">Meet Our Team</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+          <img src="assets/images/doctor1.jpg" alt="Dr. Smith" class="w-28 h-28 rounded-full mx-auto mb-4 object-cover">
+          <h3 class="text-xl font-semibold text-blue-600">Dr. Priya Patel</h3>
+          <p class="text-gray-500">Chief Medical Officer</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+          <img src="assets/images/doctor2.jpg" alt="Dr. Patel" class="w-28 h-28 rounded-full mx-auto mb-4 object-cover">
+          <h3 class="text-xl font-semibold text-blue-600">Dr. Alex Smith</h3>
+          <p class="text-gray-500">Head of Research</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+          <img src="assets/images/doctor3.jpg" alt="Dr. Chen" class="w-28 h-28 rounded-full mx-auto mb-4 object-cover">
+          <h3 class="text-xl font-semibold text-blue-600">Dr. Wei Chen</h3>
+          <p class="text-gray-500">Senior Consultant</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white py-6 shadow-inner">
+    <div class="max-w-6xl mx-auto px-6 text-center text-gray-600 text-sm">
+      © 2025 Medilink. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+  <script src="main.js"></script>
+</body>
+</html>
